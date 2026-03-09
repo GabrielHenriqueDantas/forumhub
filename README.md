@@ -1,39 +1,49 @@
-# FórumHub API REST
+ForumHub API 🚀
+O ForumHub é uma API REST desenvolvida com o ecossistema Spring, projetada para gerenciar tópicos de um fórum de discussões. O projeto foca em persistência de dados, validações de regras de negócio e segurança robusta via tokens.
 
-## Descrição do Projeto
+🛠️ Tecnologias e Ferramentas
+Java 17 & Spring Boot 3
 
-Bem-vindo ao FórumHub, um projeto desenvolvido como parte do Challenge Back End da Alura. O objetivo deste projeto é implementar uma API REST que replica a funcionalidade de um fórum, permitindo a criação, consulta, atualização e exclusão de tópicos.
+Spring Security: Controle de acesso e autenticação.
 
-### Funcionalidades da API
+JWT (JSON Web Token): Geração e validação de tokens para segurança stateless.
 
-A API foi desenvolvida utilizando o framework Spring e oferece as seguintes funcionalidades principais:
+Spring Data JPA: Abstração da camada de persistência.
 
-- **Criar um novo tópico:** Permite que os usuários criem novos tópicos no fórum.
-- **Mostrar todos os tópicos criados:** Lista todos os tópicos disponíveis no fórum.
-- **Mostrar um tópico específico:** Recupera os detalhes de um tópico específico com base em seu ID.
-- **Atualizar um tópico:** Permite que os usuários atualizem o conteúdo de um tópico existente.
-- **Eliminar um tópico:** Remove um tópico do fórum.
+Flyway: Gerenciamento de migrações do banco de dados (Migrations).
 
+Hibernate: Mapeamento Objeto-Relacional (ORM).
 
+MySQL/PostgreSQL: Banco de dados relacional.
 
-### Tecnologias Utilizadas
+Lombok: Redução de código boilerplate.
 
-- **Spring Boot:** Framework principal para a construção da API.
-- **Hibernate:** Para mapeamento objeto-relacional e interação com a base de dados.
-- **MySQL:** Banco de dados utilizado para armazenamento persistente dos dados.
-- **Spring Security:** Para implementação de autenticação e autorização.
+Validation (Bean Validation): Validação de dados de entrada.
 
+🔑 Segurança e Autenticação
+A API utiliza um fluxo de autenticação moderno:
 
-### Estrutura do Projeto
+Login: O usuário envia credenciais para o endpoint /login.
 
-O projeto está estruturado da seguinte forma:
+Validação: O Spring Security valida a senha via BCryptPasswordEncoder.
 
-- **Controller:** Contém os endpoints da API e gerencia as requisições HTTP.
-- **Repository:** Gerencia a interação com a base de dados.
-- **Model:** Define as entidades do banco de dados.
-- **DTO:** (Data Transfer Object) Facilita a transferência de dados entre as camadas da aplicação.
+Token: Se bem-sucedido, a API retorna um Token JWT.
 
+Autorização: O token deve ser enviado no cabeçalho Authorization para acessar as rotas protegidas.
 
-### Contribuições
+📂 Funcionalidades Principais
+Tópicos:
 
-Contribuições são bem-vindas! Sinta-se à vontade para abrir issues e pull requests.
+Cadastro de novos tópicos.
+
+Listagem com paginação e ordenação.
+
+Detalhamento de um tópico específico.
+
+Atualização de informações.
+
+Exclusão (Remoção lógica ou física).
+
+Usuários:
+
+Autenticação e controle de perfis.
