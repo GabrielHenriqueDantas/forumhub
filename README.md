@@ -1,7 +1,9 @@
 ForumHub API 🚀
+
 O ForumHub é uma API REST desenvolvida com o ecossistema Spring, projetada para gerenciar tópicos de um fórum de discussões. O projeto foca em persistência de dados, validações de regras de negócio e segurança robusta via tokens.
 
 🛠️ Tecnologias e Ferramentas
+
 Java 17 & Spring Boot 3
 
 Spring Security: Controle de acesso e autenticação.
@@ -21,6 +23,7 @@ Lombok: Redução de código boilerplate.
 Validation (Bean Validation): Validação de dados de entrada.
 
 🔑 Segurança e Autenticação
+
 A API utiliza um fluxo de autenticação moderno:
 
 Login: O usuário envia credenciais para o endpoint /login.
@@ -32,6 +35,7 @@ Token: Se bem-sucedido, a API retorna um Token JWT.
 Autorização: O token deve ser enviado no cabeçalho Authorization para acessar as rotas protegidas.
 
 📂 Funcionalidades Principais
+
 Tópicos:
 
 Cadastro de novos tópicos.
